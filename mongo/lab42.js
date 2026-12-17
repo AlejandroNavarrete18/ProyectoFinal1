@@ -1,0 +1,13 @@
+db = db.getSiblingDB("BDventas");
+load("/work/mongo/helper.js");
+print("== 7. ANTES: sin indice ==");
+resumen(db.Ventas.find({estado:"Pagada", idcliente:101}).explain("executionStats"));
+print("== funcion sobre campo ($expr/$year) ==");
+resumen(db.Ventas.find({$expr:{$and:[{$eq:[{$year:"$fecha_venta"},2025]},{$eq:[{$month:"$fecha_venta"},3]}]}}).explain("executionStats"));
+print("== 8. DESPUES: rango + proyeccion ==");
+resumen(db.Ventas.find({fecha_venta:{$gte:ISODate("2025-03-01T00:00:00Z"), $lt:ISODate("2025-04-01T00:00:00Z")}}, {idcliente:1, importe:1, _id:0}).explain("executionStats"));
+print("== 9. Estadisticas (MongoDB no tiene ANALYZE; se consulta collStats) ==");
+const cs = db.runCommand({collStats:"Ventas"});
+printjson({count:cs.count, size:cs.size, avgObjSize:cs.avgObjSize});
+print("== Paginacion por clave ==");
+resumen(db.Ventas.find({_id:{$gt:1000}}).sort({_id:1}).limit(100).explain("executionStats"));
