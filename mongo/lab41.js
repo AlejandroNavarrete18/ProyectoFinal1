@@ -1,0 +1,10 @@
+db = db.getSiblingDB("BDventas");
+load("/work/mongo/helper.js");
+print("Version:", db.version());
+resumen(db.Ventas.find({idcliente:101}).explain("executionStats"));
+print("--- opcounters ---");   printjson(db.serverStatus().opcounters);
+print("--- connections ---");  printjson(db.serverStatus().connections);
+print("--- mem ---");          printjson(db.serverStatus().mem);
+print("--- dbStats ---");      printjson(db.stats());
+const cs = db.runCommand({collStats:"Ventas"});
+printjson({count:cs.count, size:cs.size, avgObjSize:cs.avgObjSize, totalIndexSize:cs.totalIndexSize});
