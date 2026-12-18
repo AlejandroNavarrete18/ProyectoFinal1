@@ -1,14 +1,17 @@
+﻿# 45_pg_bloqueo_deadlock
+
+```
 VENTANA A
 Windows PowerShell
 Copyright (C) Microsoft Corporation. Todos los derechos reservados.
 
-Prueba la nueva tecnología PowerShell multiplataforma https://aka.ms/pscore6
+Prueba la nueva tecnologÃ­a PowerShell multiplataforma https://aka.ms/pscore6
 
 PS C:\Users\alexd> C:\Users\alexd\unidad4-dba
-C:\Users\alexd\unidad4-dba : El término 'C:\Users\alexd\unidad4-dba' no se reconoce como nombre de un cmdlet, función,
-archivo de script o programa ejecutable. Compruebe si escribió correctamente el nombre o, si incluyó una ruta de
-acceso, compruebe que dicha ruta es correcta e inténtelo de nuevo.
-En línea: 1 Carácter: 1
+C:\Users\alexd\unidad4-dba : El tÃ©rmino 'C:\Users\alexd\unidad4-dba' no se reconoce como nombre de un cmdlet, funciÃ³n,
+archivo de script o programa ejecutable. Compruebe si escribiÃ³ correctamente el nombre o, si incluyÃ³ una ruta de
+acceso, compruebe que dicha ruta es correcta e intÃ©ntelo de nuevo.
+En lÃ­nea: 1 CarÃ¡cter: 1
 + C:\Users\alexd\unidad4-dba
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : ObjectNotFound: (C:\Users\alexd\unidad4-dba:String) [], CommandNotFoundException
@@ -23,10 +26,10 @@ PS C:\Users\alexd\unidad4-dba> @'
 >> print("terminado");
 >> '@ | Set-Content mongo\lab45_inc.js -Encoding ascii
 PS C:\Users\alexd\unidad4-dba> UPDATE ventas SET importe = importe + 1 WHERE id = 1;
-UPDATE : El término 'UPDATE' no se reconoce como nombre de un cmdlet, función, archivo de script o programa
-ejecutable. Compruebe si escribió correctamente el nombre o, si incluyó una ruta de acceso, compruebe que dicha ruta
-es correcta e inténtelo de nuevo.
-En línea: 1 Carácter: 1
+UPDATE : El tÃ©rmino 'UPDATE' no se reconoce como nombre de un cmdlet, funciÃ³n, archivo de script o programa
+ejecutable. Compruebe si escribiÃ³ correctamente el nombre o, si incluyÃ³ una ruta de acceso, compruebe que dicha ruta
+es correcta e intÃ©ntelo de nuevo.
+En lÃ­nea: 1 CarÃ¡cter: 1
 + UPDATE ventas SET importe = importe + 1 WHERE id = 1;
 + ~~~~~~
     + CategoryInfo          : ObjectNotFound: (UPDATE:String) [], CommandNotFoundException
@@ -47,7 +50,7 @@ bdventas=#
 bdventas=# exit
 
 What's next:
-    Try Docker Debug for seamless, persistent debugging tools in any container or image → docker debug practicaPG
+    Try Docker Debug for seamless, persistent debugging tools in any container or image â†’ docker debug practicaPG
     Learn more at https://docs.docker.com/go/debug-cli/
 PS C:\Users\alexd\unidad4-dba> git add .; git commit -m "feat(lab4.5):sesion b terminada"
 On branch main
@@ -71,7 +74,7 @@ ROLLBACK
 bdventas=# exit
 
 What's next:
-    Try Docker Debug for seamless, persistent debugging tools in any container or image → docker debug practicaPG
+    Try Docker Debug for seamless, persistent debugging tools in any container or image â†’ docker debug practicaPG
     Learn more at https://docs.docker.com/go/debug-cli/
 PS C:\Users\alexd\unidad4-dba> mgx /work/mongo/lab45_inc.js
 terminado
@@ -86,23 +89,23 @@ ventana B:
 Windows PowerShell
 Copyright (C) Microsoft Corporation. Todos los derechos reservados.
 
-Prueba la nueva tecnología PowerShell multiplataforma https://aka.ms/pscore6
+Prueba la nueva tecnologÃ­a PowerShell multiplataforma https://aka.ms/pscore6
 
 PS C:\Users\alexd> cd ruta\a\unidad4-dba
 >> $env:MONGO_PASS = "admin123"
 >> . .\scripts\env.ps1
 cd : No se encuentra la ruta de acceso 'C:\Users\alexd\ruta\a\unidad4-dba' porque no existe.
-En línea: 1 Carácter: 1
+En lÃ­nea: 1 CarÃ¡cter: 1
 + cd ruta\a\unidad4-dba
 + ~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : ObjectNotFound: (C:\Users\alexd\ruta\a\unidad4-dba:String) [Set-Location], ItemNotFoundE
    xception
     + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
 
-. : El término '.\scripts\env.ps1' no se reconoce como nombre de un cmdlet, función, archivo de script o programa
-ejecutable. Compruebe si escribió correctamente el nombre o, si incluyó una ruta de acceso, compruebe que dicha ruta
-es correcta e inténtelo de nuevo.
-En línea: 3 Carácter: 3
+. : El tÃ©rmino '.\scripts\env.ps1' no se reconoce como nombre de un cmdlet, funciÃ³n, archivo de script o programa
+ejecutable. Compruebe si escribiÃ³ correctamente el nombre o, si incluyÃ³ una ruta de acceso, compruebe que dicha ruta
+es correcta e intÃ©ntelo de nuevo.
+En lÃ­nea: 3 CarÃ¡cter: 3
 + . .\scripts\env.ps1
 +   ~~~~~~~~~~~~~~~~~
     + CategoryInfo          : ObjectNotFound: (.\scripts\env.ps1:String) [], CommandNotFoundException
@@ -131,7 +134,7 @@ Use \q to quit.
 bdventas-*# \q
 
 What's next:
-    Try Docker Debug for seamless, persistent debugging tools in any container or image → docker debug practicaPG
+    Try Docker Debug for seamless, persistent debugging tools in any container or image â†’ docker debug practicaPG
     Learn more at https://docs.docker.com/go/debug-cli/
 PS C:\Users\alexd\unidad4-dba> git add .; git commit -m "feat(lab4.5):La sesion B termina su update "                   warning: in the working copy of 'mongo/lab45_inc.js', LF will be replaced by CRLF the next time Git touches it
 [main 0fc379c] feat(lab4.5):La sesion B termina su update
@@ -168,7 +171,7 @@ ROLLBACK
 bdventas=# exit
 
 What's next:
-    Try Docker Debug for seamless, persistent debugging tools in any container or image → docker debug practicaPG
+    Try Docker Debug for seamless, persistent debugging tools in any container or image â†’ docker debug practicaPG
     Learn more at https://docs.docker.com/go/debug-cli/
 PS C:\Users\alexd\unidad4-dba> mgx /work/mongo/lab45_inc.js
 terminado
@@ -178,7 +181,7 @@ VENTANA C
 Windows PowerShell
 Copyright (C) Microsoft Corporation. Todos los derechos reservados.
 
-Prueba la nueva tecnología PowerShell multiplataforma https://aka.ms/pscore6
+Prueba la nueva tecnologÃ­a PowerShell multiplataforma https://aka.ms/pscore6
 
 PS C:\Users\alexd> cd C:\Users\alexd\unidad4-dba
 PS C:\Users\alexd\unidad4-dba> . .\scripts\env.ps1
@@ -193,4 +196,7 @@ PS C:\Users\alexd\unidad4-dba> mgx --eval "db=db.getSiblingDB('BDventas'); db.Ve
 }
 PS C:\Users\alexd\unidad4-dba>
 
+
+
+```
 
